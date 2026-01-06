@@ -1,0 +1,8 @@
+{
+  "name": "ALYZ Flow",
+  "description": "A high-end Fintech SPA for capital management with a minimalist aesthetic, featuring real-time analytics, multi-user local session management, and professional expense tracking starting in 2026.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
